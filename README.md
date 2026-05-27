@@ -2,7 +2,7 @@
 I write about IT Consulting, Managed IT Services, DevOps, Cloud, SaaS, Fintech, and Startups—focusing on real-world challenges, scalable solutions, and practical insights.
 
 ## 🌐 My Blogs
-### [Most Fintech Downtime Starts With Small Operational Mistakes]{https://www.sygitech.com/blog/fintech-downtime-prevention/)
+### [Most Fintech Downtime Starts With Small Operational Mistakes](https://www.sygitech.com/blog/fintech-downtime-prevention/)
 Discover effective fintech downtime prevention strategies to keep payment systems stable, reliable, and running without unexpected disruptions.
 
 
